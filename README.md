@@ -1,2 +1,2 @@
 # Lol
-Hero de omori te amoo 
+hero Beloved 
